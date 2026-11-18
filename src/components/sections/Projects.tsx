@@ -46,6 +46,7 @@ const ProjectCard = memo(function ProjectCard({
   language,
   t 
 }: ProjectCardProps) {
+  const demo: string = project.demo;
   return (
     <motion.div
       initial={hasAnimated ? false : { opacity: 0, y: 30 }}
@@ -125,9 +126,9 @@ const ProjectCard = memo(function ProjectCard({
             {t.projects.viewCode}
           </motion.a>
           
-          {project.demo !== '#' && (
+          {demo !== '#' && (
             <motion.a
-              href={project.demo}
+              href={demo}
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
@@ -135,7 +136,7 @@ const ProjectCard = memo(function ProjectCard({
               whileTap={{ scale: 0.95 }}
               className="flex items-center text-blue-400 hover:text-blue-300 transition-colors duration-200 text-sm font-medium"
             >
-              {project.demo.includes('railway.app') ? (
+              {demo.includes('railway.app') ? (
                 <Image 
                   src="/images/profile/railway.png" 
                   alt="Railway" 
@@ -144,7 +145,7 @@ const ProjectCard = memo(function ProjectCard({
                   className="mr-2 brightness-0 invert opacity-80 group-hover:opacity-100 transition-opacity duration-200"
                   style={{ filter: 'brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(200deg)' }}
                 />
-              ) : project.demo.includes('streamlit.app') ? (
+              ) : demo.includes('streamlit.app') ? (
                 <Image 
                   src="/images/profile/stream_lite_logo.png" 
                   alt="Streamlit" 
@@ -152,7 +153,7 @@ const ProjectCard = memo(function ProjectCard({
                   height={16}
                   className="mr-2 opacity-80 group-hover:opacity-100 transition-opacity duration-200"
                 />
-              ) : project.demo.includes('vercel.app') ? (
+              ) : demo.includes('vercel.app') ? (
                 <Image 
                   src="/images/projects/vercel-icon.svg" 
                   alt="Vercel" 
@@ -165,9 +166,9 @@ const ProjectCard = memo(function ProjectCard({
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h4m4-16h6m0 0v6m0-6L10 14" />
                 </svg>
               )}
-              {project.demo.includes('railway.app') ? t.projects.viewDemo : 
-               project.demo.includes('streamlit.app') ? t.projects.interactiveDashboard :
-               project.demo.includes('vercel.app') ? t.projects.liveDemo : t.projects.liveDemo}
+              {demo.includes('railway.app') ? t.projects.viewDemo : 
+               demo.includes('streamlit.app') ? t.projects.interactiveDashboard :
+               demo.includes('vercel.app') ? t.projects.liveDemo : t.projects.liveDemo}
             </motion.a>
           )}
         </div>

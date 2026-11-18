@@ -319,7 +319,7 @@ export const PROJECTS = [
     technologies: ['Python', 'FastAPI', 'Scikit-learn', 'XGBoost', 'LightGBM', 'Docker', 'Redis', 'JWT', 'Railway'],
     image: '/images/projects/credit-risk.png',
     github: 'https://github.com/joelsolaeche/credit-risk-app',
-    demo: 'https://credit-risk-app-production.up.railway.app/login',
+    demo: '#',
     impact: {
       businessProblem: 'Traditional loan approval processes are time-consuming (3-5 days), subjective with human bias, costly with high operational overhead, and risk-prone with inconsistent risk assessment leading to higher default rates.',
       technicalAchievement: 'Built intelligent credit risk assessment platform with 15+ risk factor analysis, instant decisions with 95%+ accuracy, and 80% reduction in manual review time.',
@@ -425,7 +425,7 @@ export const PROJECTS = [
     technologies: ['Next.js', 'TypeScript', 'FastAPI', 'TensorFlow', 'ResNet50', 'BERT', 'Vision Transformer', 'Tailwind CSS', 'Python'],
     image: '/images/projects/nlp_ecommerce.png',
     github: 'https://github.com/joelsolaeche/Multimodal_E-commerce_Product_Classification_System',
-    demo: 'https://multimodalecommercenlpitems.vercel.app/',
+    demo: '#',
     impact: {
       businessProblem: 'E-commerce platforms struggle with accurate product categorization across vast inventories, leading to poor search results, misplaced products, and reduced customer satisfaction. Manual categorization is time-consuming, inconsistent, and unable to scale with growing product catalogs.',
       technicalAchievement: 'Built comprehensive multimodal AI system achieving 85%+ accuracy by combining computer vision and NLP models, with professional Next.js demo frontend showcasing 12+ ML architectures including ResNet, Vision Transformers, and BERT for real-time product classification.',
@@ -637,7 +637,7 @@ export const PROJECTS = [
     technologies: ['Next.js', 'TypeScript', 'FastAPI', 'TensorFlow', 'ResNet50', 'PostgreSQL', 'Redis', 'Docker', 'TailwindCSS'],
     image: '/images/projects/demo_ai_classifier.png',
     github: 'https://github.com/joelsolaeche/ai_classifier',
-    demo: 'https://ai-classifier-nine.vercel.app/',
+    demo: '#',
     impact: {
       businessProblem: 'Companies with large image collections face significant challenges: manual image sorting is time-consuming and error-prone, inconsistent categorization across teams, scalability issues with growing datasets, and high operational costs for manual classification.',
       technicalAchievement: 'Built enterprise-grade AI platform achieving 85%+ accuracy with ResNet50, 95% time reduction in processing workflows, real-time classification with <2 second response times, and scalable microservices architecture handling 100+ images per minute.',
@@ -743,7 +743,7 @@ export const PROJECTS = [
     technologies: ['Python', 'Scikit-learn', 'LightGBM', 'Streamlit', 'Plotly', 'Pandas', 'NumPy', 'Jupyter'],
     image: '/images/projects/demo_home_credit.png',
     github: 'https://github.com/joelsolaeche/home_credit_pipeline',
-    demo: 'https://joelsolaeche-home-credit-pipeline-streamlit-app-axfgds.streamlit.app/',
+    demo: '#',
     impact: {
       businessProblem: 'Financial institutions need to predict loan default risk to reduce losses while maintaining access to credit. The challenge involves analyzing 246K+ loan applications with 122 features to identify potential defaulters.',
       technicalAchievement: 'Built end-to-end ML pipeline achieving 75.5% AUC-ROC with LightGBM, comprehensive EDA revealing key business insights, and production-ready modular architecture with multiple model comparison.',
