@@ -6,8 +6,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { PORTFOLIO_DATA } from '@/lib/constants';
 import { useLanguage } from '@/contexts/LanguageContext';
 
-const ROLES_EN = ['AI Engineer', 'Full-Stack Developer', 'ML Engineer'];
-const ROLES_JA = ['AIエンジニア', 'フルスタック開発者', 'MLエンジニア'];
+const ROLES_EN = ['Forward Deployed Engineer', 'AI Engineer', 'LLM Applications, Agents & RAG', 'Full-Stack Developer'];
+const ROLES_JA = ['フォワードデプロイドエンジニア', 'AIエンジニア', 'LLMアプリ・エージェント・RAG', 'フルスタック開発者'];
 
 const Hero = () => {
   const { t, language } = useLanguage();
@@ -97,7 +97,7 @@ const Hero = () => {
             >
               <div className="w-1.5 h-1.5 bg-blue-400 rounded-full" />
               <span className="text-xs text-blue-400 font-medium tracking-wide">
-                {language === 'ja' ? 'AI・フルスタックエンジニア' : 'AI & Full-Stack Engineer'}
+                {language === 'ja' ? 'フォワードデプロイドエンジニア｜AIエンジニア' : 'Forward Deployed Engineer | AI Engineer'}
               </span>
             </motion.div>
 
@@ -165,7 +165,7 @@ const Hero = () => {
               className="flex flex-col sm:flex-row gap-2.5 justify-center lg:justify-start mb-6"
             >
               <a
-                href="/resumes/Joel_Solaeche_Resume_EN_202605.pdf"
+                href="/resumes/Joel_Solaeche_Resume_EN_202611.pdf"
                 download="Joel_Solaeche_Resume_EN.pdf"
                 className="inline-flex items-center justify-center gap-2 px-4 py-2 bg-zinc-900/80 text-slate-300 rounded-lg text-sm font-medium hover:bg-zinc-800 hover:text-white transition-colors duration-200 border border-zinc-700 hover:border-zinc-600 cursor-pointer"
               >

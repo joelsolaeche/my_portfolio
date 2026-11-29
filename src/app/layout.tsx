@@ -11,14 +11,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Joel Solaeche - AI Engineer",
-  description: "Portfolio of Joel Solaeche, an AI Engineer with 3+ years building ML/AI systems. Also skilled in full stack development with React, JavaScript, and modern web technologies.",
-  keywords: ["AI Engineer", "Machine Learning", "AI", "Python", "TensorFlow", "Deep Learning", "Joel Solaeche", "Software Developer", "React", "JavaScript", "JLPT N1", "Japanese Speaking Engineer"],
+  title: "Joel Solaeche - Forward Deployed Engineer | AI Engineer",
+  description: "Portfolio of Joel Solaeche, Forward Deployed Engineer and AI Engineer. Ships LLM applications end to end: agents with tool calling and MCP, RAG-grounded tutors, and the APIs, backend, and evaluation around them.",
+  keywords: ["Forward Deployed Engineer", "AI Engineer", "Applied AI Engineer", "LLM Applications", "AI Agents", "RAG", "MCP", "LangGraph", "Python", "TypeScript", "Next.js", "Joel Solaeche", "JLPT N1", "Japanese Speaking Engineer"],
   authors: [{ name: "Joel Solaeche" }],
   creator: "Joel Solaeche",
   openGraph: {
-    title: "Joel Solaeche - AI Engineer",
-    description: "AI Engineer with 3+ years building ML/AI systems",
+    title: "Joel Solaeche - Forward Deployed Engineer | AI Engineer",
+    description: "Forward Deployed Engineer | AI Engineer. LLM applications, agents & RAG.",
     url: "https://joelsolaeche.com",
     siteName: "Joel Solaeche Portfolio",
     type: "website",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Joel Solaeche - AI Engineer",
-    description: "AI Engineer with 3+ years building ML/AI systems",
+    title: "Joel Solaeche - Forward Deployed Engineer | AI Engineer",
+    description: "Forward Deployed Engineer | AI Engineer. LLM applications, agents & RAG.",
     creator: "@joelsolaeche",
   },
   robots: {

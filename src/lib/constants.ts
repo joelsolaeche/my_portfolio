@@ -9,8 +9,8 @@ export const NAVIGATION_ITEMS = [
 
 export const PORTFOLIO_DATA = {
   name: 'Joel Solaeche',
-  title: 'AI Engineer',
-  description: 'AI Engineer with 3+ years building ML/AI systems. Also skilled in full stack development with React, JavaScript, and modern web technologies',
+  title: 'Forward Deployed Engineer | AI Engineer',
+  description: 'AI engineer with 2 years of experience building LLM applications end to end: agents, RAG, and the APIs and backend around them.',
   location: 'Buenos Aires, Argentina',
   email: 'joel_solaeche@hotmail.com',
   github: 'https://github.com/joelsolaeche',
@@ -51,7 +51,7 @@ export const SKILLS = [
 
   // Cloud & DevOps
   { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg', category: 'DevOps' },
-  { name: 'AWS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg', category: 'DevOps' },
+  { name: 'AWS', icon: '/images/stack/aws.svg', category: 'DevOps' },
   { name: 'Vercel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg', category: 'DevOps' },
   { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg', category: 'DevOps' },
   { name: 'GitHub', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg', category: 'DevOps' },
@@ -101,107 +101,36 @@ export const PROJECTS = [
     id: 1,
     title: 'AI-Powered Shopping Assistant',
     titleJa: 'AI駆動ショッピングアシスタント',
-    description: 'Production-ready conversational AI system for intelligent e-commerce customer service using LangGraph, LangChain, and Model Context Protocol (MCP) with web search capabilities',
-    descriptionJa: 'LangGraph、LangChain、Model Context Protocol（MCP）とWeb検索機能を使用したインテリジェントなeコマースカスタマーサービス向け本番対応会話AIシステム',
-    detailedDescription: 'Advanced AI shopping assistant revolutionizing e-commerce customer service with natural language understanding, contextual conversations, and intelligent web integration',
-    technologies: ['LangChain', 'LangGraph', 'OpenAI GPT-4o-mini', 'Chroma', 'HuggingFace', 'Brave Search API', 'MCP', 'Streamlit', 'Python', 'Pandas', 'Agents'],
+    label: 'Personal project',
+    labelJa: '個人プロジェクト',
+    description: 'Personal project: conversational shopping assistant built with LangGraph, LangChain, MCP, and RAG, with human approval for sensitive actions.',
+    descriptionJa: '個人プロジェクト：LangGraph、LangChain、MCP、RAGで構築した対話型ショッピングアシスタント。機密性の高い操作には人間の承認が必要。',
+    technologies: ['LangChain', 'LangGraph', 'MCP', 'RAG', 'OpenAI GPT-4o-mini', 'Chroma', 'HuggingFace', 'Brave Search API', 'Streamlit', 'Python'],
     image: '/images/projects/AI_assistant_agent.png',
     github: 'https://github.com/joelsolaeche/AI-Powered-Shopping-Assistant',
     demo: '#',
     impact: {
-      businessProblem: 'Traditional e-commerce platforms struggle with generic search results that don\'t understand natural language, disconnected shopping experiences across product discovery and purchase, overwhelming customer support teams with routine inquiries, and lack of personalization based on purchase history.',
-      technicalAchievement: 'Built intelligent conversational AI system using LangGraph state machine orchestration with GPT-4o-mini, semantic product search over 49,688 products using vector embeddings, and 6 Brave Search MCP tools for real-time web integration. Achieved 100% test coverage with 26 passing tests.',
+      businessProblem: 'Personal project: an LLM agent that handles product search, cart actions, and support requests for an e-commerce store, while keeping sensitive actions under human control.',
+      technicalAchievement: 'Built a LangGraph agent with LangChain tools, RAG product search over a catalog, and MCP-based web search. Sensitive actions such as refunds and account issues require human approval.',
       results: [
-        '49,688 products searchable via semantic vector embeddings',
-        'Natural language understanding for intuitive product discovery',
-        '6 Brave Search tools: web, news, video, images, local, AI summaries',
-        'Real-time cart management with session persistence',
-        'Intelligent escalation to human support for sensitive operations',
-        'Human-in-the-loop approval workflow for refunds and account issues',
-        '100% test coverage with comprehensive integration tests'
+        'LangGraph state machine for the conversation flow',
+        'RAG product search with vector embeddings',
+        'MCP tools for web search (Brave Search)',
+        'Separate sales and support assistants',
+        'Human approval before sensitive actions'
       ]
     },
     impactJa: {
-      businessProblem: '従来のeコマースプラットフォームは、自然言語を理解しない一般的な検索結果、製品発見と購入にわたる分断されたショッピング体験、日常的な問い合わせで圧倒されるカスタマーサポートチーム、購入履歴に基づくパーソナライゼーションの欠如に苦戦しています。',
-      technicalAchievement: 'GPT-4o-miniを使用したLangGraphステートマシンオーケストレーション、ベクトル埋め込みによる49,688製品の意味検索、リアルタイムWeb統合のための6つのBrave Search MCPツールを使用したインテリジェントな会話AIシステムを構築。26のテストが通過し100%のテストカバレッジを達成。',
+      businessProblem: '個人プロジェクト：ECストア向けに商品検索・カート操作・サポート対応を行うLLMエージェント。機密性の高い操作は人間の管理下に置く設計。',
+      technicalAchievement: 'LangChainツール、商品カタログに対するRAG検索、MCPベースのWeb検索を備えたLangGraphエージェントを構築。返金やアカウント関連などの機密操作には人間の承認が必要。',
       results: [
-        '意味的ベクトル埋め込みによる49,688製品の検索可能化',
-        '直感的な製品発見のための自然言語理解',
-        '6つのBrave Searchツール：Web、ニュース、動画、画像、ローカル、AIサマリー',
-        'セッション永続化によるリアルタイムカート管理',
-        '機密操作のための人間サポートへのインテリジェントなエスカレーション',
-        '払い戻しとアカウント問題のための人間参加型承認ワークフロー',
-        '包括的統合テストによる100%テストカバレッジ'
+        '会話フローを管理するLangGraphステートマシン',
+        'ベクトル埋め込みによるRAG商品検索',
+        'Web検索用のMCPツール（Brave Search）',
+        '販売用とサポート用のアシスタントを分離',
+        '機密操作の前に人間が承認'
       ]
-    },
-    architecture: {
-      before: [
-        'Generic keyword search → Poor natural language understanding',
-        'Disconnected product discovery → Separate from shopping cart',
-        'Manual customer support → All inquiries require human intervention',
-        'No web integration → Limited to static catalog data',
-        'Total: Fragmented experience with high support costs'
-      ],
-      after: [
-        'Semantic vector search → Natural language product discovery',
-        'LangGraph state machine → Contextual conversation flow management',
-        'Intelligent escalation → Automated handling with human-in-the-loop',
-        'MCP web integration → Real-time Brave Search across 6 tools',
-        'Total: Unified AI-powered experience with 26/26 tests passing'
-      ]
-    },
-    architectureJa: {
-      before: [
-        '一般的キーワード検索 → 自然言語理解が不十分',
-        '分断された製品発見 → ショッピングカートとの分離',
-        '手動カスタマーサポート → すべての問い合わせが人間の介入を必要',
-        'Web統合なし → 静的カタログデータに限定',
-        '合計：高いサポートコストを伴う断片化された体験'
-      ],
-      after: [
-        '意味的ベクトル検索 → 自然言語製品発見',
-        'LangGraphステートマシン → コンテキスト認識会話フロー管理',
-        'インテリジェントなエスカレーション → 人間参加型自動処理',
-        'MCP Web統合 → 6つのツールにわたるリアルタイムBrave Search',
-        '合計：26/26テスト通過によるAI駆動統合体験'
-      ]
-    },
-    features: [
-      'Intelligent Product Search: Semantic vector search with HuggingFace embeddings over 49,688 products',
-      'Smart Shopping Cart: Add, remove, update quantities with session persistence',
-      'Web Search Integration: 6 Brave Search MCP tools (web, news, video, images, local, AI summaries)',
-      'Customer Support Escalation: Automatic detection and human-in-the-loop approval workflow',
-      'LangGraph State Machine: Contextual conversation orchestration with memory',
-      'Multi-Agent Architecture: Separate sales and support assistants with specialized tools',
-      'Purchase History Analysis: Personalized recommendations based on past orders',
-      'Production Ready: 100% test coverage with 26 comprehensive tests'
-    ],
-    featuresJa: [
-      'インテリジェントな製品検索：49,688製品にわたるHuggingFace埋め込みを使用した意味的ベクトル検索',
-      'スマートショッピングカート：セッション永続化による追加、削除、数量更新',
-      'Web検索統合：6つのBrave Search MCPツール（Web、ニュース、動画、画像、ローカル、AIサマリー）',
-      'カスタマーサポートエスカレーション：自動検出と人間参加型承認ワークフロー',
-      'LangGraphステートマシン：メモリ付きコンテキスト認識会話オーケストレーション',
-      'マルチエージェントアーキテクチャ：特化ツールを持つ独立した販売およびサポートアシスタント',
-      '購入履歴分析：過去の注文に基づくパーソナライズド推奨',
-      '本番対応：26の包括的テストによる100%テストカバレッジ'
-    ],
-    highlights: [
-      'Advanced AI Stack: LangChain, LangGraph, MCP integration with GPT-4o-mini',
-      'Semantic Search: 49,688 products with vector embeddings for natural language queries',
-      'Production Quality: 100% test coverage with comprehensive integration testing',
-      'Hybrid Intelligence: Combines product catalog with real-time web search',
-      'Modern Architecture: State machine orchestration with human-in-the-loop workflows',
-      'Complete Solution: End-to-end system from product search to customer support'
-    ],
-    highlightsJa: [
-      '高度AIスタック：GPT-4o-miniとのLangChain、LangGraph、MCP統合',
-      '意味検索：自然言語クエリのためのベクトル埋め込みによる49,688製品',
-      '本番品質：包括的統合テストによる100%テストカバレッジ',
-      'ハイブリッドインテリジェンス：製品カタログとリアルタイムWeb検索の組み合わせ',
-      'モダンアーキテクチャ：人間参加型ワークフローによるステートマシンオーケストレーション',
-      '完全ソリューション：製品検索からカスタマーサポートまでのエンドツーエンドシステム'
-    ]
+    }
   },
   {
     id: 2,
@@ -631,107 +560,34 @@ export const PROJECTS = [
     id: 6,
     title: 'AI Vision Classifier',
     titleJa: 'AI画像分類システム',
-    description: 'Enterprise-grade full-stack application with ResNet50 AI model for automated image classification across 1000+ categories, featuring 95% time reduction and real-time processing',
-    descriptionJa: '1000以上のカテゴリに対応するResNet50 AIモデルを使用した企業級フルスタックアプリケーション。95%の時間短縮とリアルタイム処理を実現',
-    detailedDescription: 'Comprehensive AI-powered platform that transforms business image processing workflows through intelligent automation, modern user experience, and scalable microservices architecture',
-    technologies: ['Next.js', 'TypeScript', 'FastAPI', 'TensorFlow', 'ResNet50', 'PostgreSQL', 'Redis', 'Docker', 'TailwindCSS'],
+    label: 'Personal project',
+    labelJa: '個人プロジェクト',
+    description: 'Personal project: image classifier web app that serves a pretrained ResNet50 model through a FastAPI backend, with PostgreSQL, Redis, and Docker.',
+    descriptionJa: '個人プロジェクト：学習済みResNet50モデルをFastAPIバックエンドで提供する画像分類Webアプリ。PostgreSQL、Redis、Docker を使用。',
+    technologies: ['Python', 'FastAPI', 'Next.js', 'Streamlit', 'TensorFlow', 'ResNet50', 'PostgreSQL', 'Redis', 'Docker'],
     image: '/images/projects/demo_ai_classifier.png',
     github: 'https://github.com/joelsolaeche/ai_classifier',
     demo: '#',
     impact: {
-      businessProblem: 'Companies with large image collections face significant challenges: manual image sorting is time-consuming and error-prone, inconsistent categorization across teams, scalability issues with growing datasets, and high operational costs for manual classification.',
-      technicalAchievement: 'Built enterprise-grade AI platform achieving 85%+ accuracy with ResNet50, 95% time reduction in processing workflows, real-time classification with <2 second response times, and scalable microservices architecture handling 100+ images per minute.',
+      businessProblem: 'Personal project: an end-to-end web app for classifying uploaded images.',
+      technicalAchievement: 'Served a pretrained ResNet50 (ImageNet) model behind a FastAPI API with Redis and PostgreSQL, with a web frontend for uploads and predictions, containerized with Docker.',
       results: [
-        '95% reduction in image processing workflows',
-        '85%+ accuracy using ResNet50 deep learning model',
-        '<2 second response times for real-time processing',
-        '100+ images per minute throughput capacity',
-        '1000+ object categories supported via ImageNet',
-        'Significant cost savings through automation',
-        '99.9% uptime availability with containerized deployment'
+        'Pretrained ResNet50 model (ImageNet categories)',
+        'FastAPI backend with Redis and PostgreSQL',
+        'Upload UI with prediction confidence scores',
+        'Docker-based deployment'
       ]
     },
     impactJa: {
-      businessProblem: '大規模画像コレクションを持つ企業は重要な課題に直面：手動画像分類は時間がかかりエラーが発生しやすく、チーム間で分類が一貫せず、データセット増加に伴うスケーラビリティ問題、手動分類の高い運営コスト。',
-      technicalAchievement: 'ResNet50で85%以上の精度を達成する企業級AIプラットフォームを構築。処理ワークフローの95%時間短縮、2秒未満の応答時間でのリアルタイム分類、毎分100画像以上を処理するスケーラブルなマイクロサービスアーキテクチャ。',
+      businessProblem: '個人プロジェクト：アップロードした画像を分類するエンドツーエンドのWebアプリ。',
+      technicalAchievement: '学習済みResNet50（ImageNet）モデルを、RedisとPostgreSQLを使うFastAPI APIで提供。アップロードと予測結果表示のWebフロントエンドを備え、Dockerでコンテナ化。',
       results: [
-        '画像処理ワークフローの95%削減',
-        'ResNet50深層学習モデルによる85%以上の精度',
-        'リアルタイム処理での2秒未満の応答時間',
-        '毎分100画像以上のスループット容量',
-        'ImageNet経由で1000以上のオブジェクトカテゴリをサポート',
-        '自動化による大幅なコスト削減',
-        'コンテナ化デプロイメントによる99.9%稼働率'
+        '学習済みResNet50モデル（ImageNetカテゴリ）',
+        'Redis・PostgreSQL を使うFastAPIバックエンド',
+        '予測の信頼度スコアを表示するアップロードUI',
+        'Dockerによるデプロイ'
       ]
-    },
-    architecture: {
-      before: [
-        'Manual image sorting → Time-consuming and error-prone',
-        'Inconsistent categorization → Variable team results',
-        'Limited scalability → Cannot handle growing datasets',
-        'High operational costs → Manual labor intensive',
-        'Total: Inefficient, costly, and non-scalable process'
-      ],
-      after: [
-        'AI-powered classification → ResNet50 with 85%+ accuracy',
-        'Real-time processing → <2 second response times',
-        'Microservices architecture → Independent scaling components',
-        'Modern full-stack design → Next.js + FastAPI + TensorFlow',
-        'Total: Automated, scalable, cost-effective enterprise solution'
-      ]
-    },
-    architectureJa: {
-      before: [
-        '手動画像分類 → 時間がかかりエラーが発生しやすい',
-        '一貫性のない分類 → チーム結果にばらつき',
-        '限定的スケーラビリティ → 成長するデータセットに対応不可',
-        '高い運営コスト → 手動労働集約的',
-        '合計：非効率、高コスト、非スケーラブルなプロセス'
-      ],
-      after: [
-        'AI駆動分類 → 85%以上の精度のResNet50',
-        'リアルタイム処理 → 2秒未満の応答時間',
-        'マイクロサービスアーキテクチャ → 独立スケーリングコンポーネント',
-        'モダンフルスタック設計 → Next.js + FastAPI + TensorFlow',
-        '合計：自動化、スケーラブル、費用対効果の高い企業ソリューション'
-      ]
-    },
-    features: [
-      'Advanced AI Classification: ResNet50 deep learning model with 1000+ ImageNet categories',
-      'Modern Frontend Experience: Next.js with glassmorphism design and smooth animations',
-      'Real-time Processing Pipeline: FastAPI backend with async processing and job queuing',
-      'Enterprise Security: JWT authentication, CORS protection, and input validation',
-      'Scalable Architecture: Docker containerization with microservices design',
-      'Professional UI/UX: Drag & drop uploads, real-time previews, and confidence scoring',
-      'Performance Optimized: Redis caching, image compression, and responsive design',
-      'Production Ready: Comprehensive logging, health checks, and monitoring capabilities'
-    ],
-    featuresJa: [
-      '高度AI分類：1000以上のImageNetカテゴリを持つResNet50深層学習モデル',
-      'モダンフロントエンド体験：グラスモーフィズム設計とスムーズアニメーションのNext.js',
-      'リアルタイム処理パイプライン：非同期処理とジョブキューイング付きFastAPIバックエンド',
-      'エンタープライズセキュリティ：JWT認証、CORS保護、入力検証',
-      'スケーラブルアーキテクチャ：マイクロサービス設計によるDockerコンテナ化',
-      'プロフェッショナルUI/UX：ドラッグ&ドロップアップロード、リアルタイムプレビュー、信頼度スコア',
-      'パフォーマンス最適化：Redisキャッシュ、画像圧縮、レスポンシブデザイン',
-      '本番対応：包括的ログ記録、ヘルスチェック、監視機能'
-    ],
-    highlights: [
-      'Enterprise Application: Full-stack solution demonstrating advanced software engineering and AI integration',
-      'Business Impact: 95% time reduction with $150,000+ annual savings through automation',
-      'Technical Excellence: Modern tech stack with Next.js, FastAPI, TensorFlow, and containerized deployment',
-      'AI Innovation: Production-ready ML pipeline with ResNet50 achieving 85%+ accuracy across 1000+ categories',
-      'User Experience: Intuitive interface with glassmorphism design and real-time feedback',
-      'Industry Ready: Scalable architecture supporting multiple business applications and use cases'
-    ],
-    highlightsJa: [
-      'エンタープライズアプリケーション：高度なソフトウェアエンジニアリングとAI統合を実証するフルスタックソリューション',
-      'ビジネスインパクト：自動化による95%時間短縮で年間$150,000以上の節約',
-      '技術的卓越性：Next.js、FastAPI、TensorFlow、コンテナ化デプロイメントによるモダン技術スタック',
-      'AI革新：1000以上のカテゴリで85%以上の精度を達成するResNet50による本番対応MLパイプライン',
-      'ユーザー体験：グラスモーフィズム設計とリアルタイムフィードバックによる直感的インターフェース',
-      '業界対応：複数のビジネスアプリケーションとユースケースをサポートするスケーラブルアーキテクチャ'
-    ]
+    }
   },
   {
     id: 7,

@@ -9,36 +9,26 @@ import SectionHeader from '@/components/ui/SectionHeader';
 const EXPERIENCE = [
   {
     id: 0,
-    title: 'AI Engineer',
+    title: 'Forward Deployed Engineer / AI Engineer',
     company: 'Taller Technologies',
     companyColor: '#ef4444',
     logo: '/images/companies/taller_technologies_logo.jpg',
-    period: 'Mar 2025 - Present',
-    location: 'United States (Remote)',
-    employmentType: 'Full-time',
+    period: 'Mar 2026 - Present',
+    location: 'Remote',
+    locationJa: 'リモート',
     description: [
-      'Contributing to Chiron, an agentic operating system platform that orchestrates multiple AI engineering agents for code analysis, document processing, and project setup',
-      'Concurrently building an AI-native e-learning platform with the team — cohort-based courses with Mux video streaming, interactive quizzes, and an Anthropic-powered AI tutor on Next.js 15 + Supabase (Auth, Postgres, RLS)',
-      'Diagnosed and resolved data persistence bugs in the local dev environment — fixed Docker Compose to bind-mount Firebase Firestore and Storage emulator data across container restarts',
-      'Resolved unintentional spawning of multiple agent instances that caused duplicate operations and state conflicts',
-      'Collaborated on DevOps setup scripts (setup.sh, rebuild.sh) for streamlined onboarding, service rebuilding, and environment variable injection',
-      'Stabilized the Firebase emulator container entrypoint to ensure correct startup sequencing before dependent services come online',
-      'Tested end-to-end flows across Manager and Engineers Next.js dashboards and validated agent task assignment and Firestore output persistence',
-      'Contributed to naming and structural refactors following Clean Architecture conventions (domain/, application/, infrastructure/)',
-      'Investigated and resolved cross-platform Docker volume and file permission differences between macOS and Windows'
+      'Core developer on the launch team of Taller Academy, the company\'s AI-native enterprise learning platform. Launched in Jul 2026: 7,000+ enrollments, 30+ courses with an AI tutor, and 240+ certificates; now used by client teams.',
+      'Built Taller Agent, the in-platform LLM agent (LangChain, LangGraph, MCP; GPT-4o and Claude) for navigation, enrollment, cohort creation, and learner management, with user approval before any state-changing action.',
+      'Built the RAG tutor that gives cited answers over course PDFs, transcripts, Markdown, and labs.',
+      'Full-stack delivery with Next.js, TypeScript, and PostgreSQL / Supabase; deployed on Azure with Docker, Kubernetes, and ArgoCD. Work in English with clients.'
     ],
     descriptionJa: [
-      'Chironというコード分析、ドキュメント処理、プロジェクトセットアップのための複数のAIエンジニアリングエージェントを調整するエージェント型OSプラットフォームの開発に貢献',
-      'チームメンバーとAIネイティブEラーニングプラットフォームを並行開発—Mux動画ストリーミング、インタラクティブクイズ、AnthropicベースのAIチューターを搭載したコホート型コースをNext.js 15 + Supabase（Auth、Postgres、RLS）で構築',
-      'ローカル開発環境のデータ永続化バグを診断・修正：Firebase FirestoreとStorageエミュレータのデータをコンテナ再起動後も保持するようDocker Composeを修正',
-      '重複操作や状態競合を引き起こす意図しない複数エージェントインスタンスの生成問題を解決',
-      'スムーズなオンボーディングとサービス再構築のためのDevOpsセットアップスクリプト（setup.sh、rebuild.sh）の整備に協力',
-      '依存サービスが起動する前に正しい起動シーケンスを確保するFirebaseエミュレータコンテナのエントリポイントを安定化',
-      'ManagerおよびEngineers Next.jsダッシュボードのエンドツーエンドフローをテストし、エージェントのタスク割り当てとFirestore出力永続化を検証',
-      'クリーンアーキテクチャ規約（domain/、application/、infrastructure/）に従った命名・構造リファクタリングに貢献',
-      'macOSとWindows間のDockerボリュームとファイルパーミッションの差異を調査・解決'
+      '同社のAIネイティブな企業向け学習プラットフォーム「Taller Academy」の立ち上げチームでコア開発者を担当。2026年7月ローンチ：受講登録7,000件以上、AIチューター付きコース30以上、修了証240件以上。現在はクライアント企業のチームにも利用されている。',
+      '画面遷移・受講登録・コホート作成・受講者管理を行うプラットフォーム内LLMエージェント「Taller Agent」（LangChain、LangGraph、MCP、GPT-4o / Claude）を構築。状態を変更する操作はユーザー承認後にのみ実行。',
+      'コースのPDF、文字起こし、Markdown、ラボ教材をもとに出典付きで回答するRAGチューターを構築。',
+      'Next.js、TypeScript、PostgreSQL / Supabaseでフルスタック開発。Azure上でDocker、Kubernetes、ArgoCDを使いデプロイ。クライアントとは英語でやり取り。'
     ],
-    technologies: ['TypeScript', 'Next.js', 'Node.js', 'Supabase', 'Mux', 'Vercel AI SDK', 'Anthropic', 'Docker', 'Firebase', 'Claude API', 'Pinecone', 'Neo4j', 'InversifyJS'],
+    technologies: ['Next.js', 'TypeScript', 'PostgreSQL', 'Supabase', 'LangChain', 'LangGraph', 'MCP', 'OpenAI GPT-4o', 'Claude', 'RAG', 'Azure', 'Docker', 'Kubernetes', 'ArgoCD'],
     isActive: true
   },
   {
@@ -47,24 +37,22 @@ const EXPERIENCE = [
     company: 'LinkedIn',
     companyColor: '#0A66C2',
     logo: '/images/companies/LinkedIn_icon.svg.png',
-    period: 'Apr 2025 - Present',
-    location: 'United States (Remote)',
-    employmentType: 'Part-time · Contract',
+    period: 'Apr 2026 - Present',
+    location: 'Remote, United States',
+    locationJa: 'リモート（米国）',
+    employmentType: 'Part-time',
+    employmentTypeJa: 'パートタイム',
     description: [
-      'Wrote ground-truth code in real open-source repositories to evaluate AI code completion tools, then studied and annotated AI agent behavior across TypeScript, JavaScript, and other languages',
-      'Compared leading AI coding assistants on suggestion quality, response latency, and contextual understanding using a defined scoring rubric',
-      'Analyzed AI behavior across diverse task categories: symbol renaming, bug detection, smart rewrites, multi-file refactors, import resolution, and pattern-based completions',
-      'Documented raw AI outputs verbatim and provided scored comparative analysis, identifying strengths, failure modes, and edge cases in agent reasoning',
-      'Maintained annotation consistency across dozens of tasks to produce structured data contributing to next-generation AI developer tools'
+      'Completed 88+ blinded evaluations of AI code-editing suggestions across TypeScript, Python, C#, JavaScript, and C++, covering about 10 task categories.',
+      'Compared AI coding assistants on suggestion quality and understanding of the codebase, using a defined scoring rubric.',
+      'Separated real model failures from tool, IDE, and environment issues, and documented them clearly.'
     ],
     descriptionJa: [
-      '実際のオープンソースリポジトリでグラウンドトゥルースコードを記述してAIコード補完ツールを評価し、TypeScript、JavaScript等の複数言語にわたるAIエージェントの動作を分析・アノテーション',
-      '定義されたスコアリングルーブリックを使用して、提案品質、応答レイテンシー、コードベースの文脈理解でAIコーディングアシスタントを比較評価',
-      'シンボルリネーム、バグ検出、スマートリライト、マルチファイルリファクタリング、インポート解決、パターンベース補完など多様なタスクカテゴリにわたるAIの動作を分析',
-      'AIの生出力を逐語的に記録し、エージェント推論の強み、失敗モード、エッジケースを特定するスコア付き比較分析を提供',
-      '次世代AIデベロッパーツールの改善に貢献する構造化アノテーションデータを生成するため、数十のタスクにわたって一貫した評価基準を維持'
+      'TypeScript、Python、C#、JavaScript、C++にわたり、約10カテゴリのAIコード編集提案のブラインド評価を88件以上実施。',
+      '定義されたスコアリングルーブリックに基づき、提案の品質とコードベースの理解度でAIコーディングアシスタントを比較評価。',
+      'モデル本来の失敗と、ツール・IDE・環境起因の問題を切り分け、わかりやすく記録。'
     ],
-    technologies: ['TypeScript', 'JavaScript', 'VS Code', 'Code Review', 'AI Evaluation', 'Data Annotation', 'Static Code Analysis'],
+    technologies: ['TypeScript', 'Python', 'C#', 'JavaScript', 'C++', 'AI Evaluation'],
     isActive: true
   },
   {
@@ -73,66 +61,57 @@ const EXPERIENCE = [
     company: 'Algolabs AI',
     companyColor: '#22d3ee',
     logo: '/images/companies/algolabs-icon.png',
-    period: 'Oct 2025 - March 2026',
-    location: 'Argentina (Remote)',
+    period: 'Oct 2025 - Mar 2026',
+    location: 'Remote',
+    locationJa: 'リモート',
     description: [
-      'Developed and optimized computer vision algorithms for image and video detection, classification, and segmentation',
-      'Developed a computer vision system and full-stack application with Flask for warehouse robots to recognize and match product positions using YOLO-based object detection',
-      'Implemented and trained deep learning models using CNNs and other modern architectures',
-      'Prepared and preprocessed datasets, including data cleaning, labeling, and augmentation',
-      'Evaluated and fine-tuned model performance through accuracy and efficiency metrics',
-      'Integrated trained models into testing and production environments',
-      'Collaborated with senior and junior engineers within agile workflows (Scrum/Kanban)',
-      'Participated in code reviews and contributed technical improvement proposals'
+      'Built a pallet recognition system for warehouse logistics, taking it from model to production: 95%+ accuracy and ~85% less manual verification.',
+      'Trained and tuned YOLO / YOLO11 detection models, including dataset preparation, labeling, and augmentation.',
+      'Deployed on NVIDIA Jetson with OpenCV, and optimized inference with OpenVINO and TensorRT.',
+      'Worked in an agile team (Scrum / Kanban) and took part in code reviews.'
     ],
     descriptionJa: [
-      '画像およびビデオの検出、分類、セグメンテーション用のコンピュータビジョンアルゴリズムを開発・最適化',
-      'YOLOベースのオブジェクト検出を使用して製品位置を認識・照合する倉庫ロボット向けのコンピュータビジョンシステムとFlaskフルスタックアプリケーションを開発',
-      'CNNおよび他の最新アーキテクチャを使用したディープラーニングモデルの実装とトレーニング',
-      'データクリーニング、ラベリング、拡張を含むデータセットの準備と前処理',
-      '精度と効率メトリクスを通じたモデルパフォーマンスの評価と微調整',
-      'トレーニング済みモデルをテスト環境と本番環境に統合',
-      'アジャイルワークフロー（Scrum/Kanban）内でシニアおよびジュニアエンジニアと協力',
-      'コードレビューに参加し、技術改善提案に貢献'
+      '倉庫物流向けのパレット認識システムをモデル開発から本番まで担当：精度95%以上、手動確認を約85%削減。',
+      'データセットの準備・ラベリング・拡張を含め、YOLO / YOLO11の検出モデルを学習・チューニング。',
+      'NVIDIA Jetson上にOpenCVでデプロイし、OpenVINOとTensorRTで推論を最適化。',
+      'アジャイルチーム（Scrum / Kanban）で開発し、コードレビューに参加。'
     ],
-    technologies: ['TensorFlow', 'PyTorch', 'OpenCV', 'OpenVINO', 'NVIDIA SDK', 'TensorRT', 'Jetson Nano', 'DeepStream', 'Docker', 'Git', 'Flask', 'YOLO'],
+    technologies: ['YOLO', 'YOLO11', 'OpenCV', 'NVIDIA Jetson', 'OpenVINO', 'TensorRT', 'Python', 'Docker'],
     isActive: false
   },
   {
     id: 2,
-    title: 'AI Trainer & Developer',
-    company: 'Scale AI',
+    title: 'AI Trainer',
+    company: 'Scale AI / Outlier',
     companyColor: '#c084fc',
     logo: '/images/companies/scale_icon.png',
-    period: 'Aug 2024 - Sep 2025',
-    location: 'United States (Remote)',
+    period: 'Mar 2025 - Sep 2025',
+    location: 'Remote',
+    locationJa: 'リモート',
     description: [
-      'Enhanced AI code assistants (Claude Code, Copilot, Codex, Gemini Code Assist) through multi-turn prompt engineering and rubric-based evaluation',
-      'Designed context-engineered prompts and evaluation frameworks for AI agents performing refactoring, debugging, and documentation tasks',
-      'Guided specialized LLM agents through real-world coding workflows and repository improvements, contributing to AI-assisted SDLC research',
-      'Configured and Dockerized repositories for automated testing and reproducible environments with GitHub integration',
-      'Prototyped rule-based, command-driven AI workflows using Cursor and MCP (Model Context Protocol) concepts',
-      'Collaborated in RLHF pipeline to improve AI understanding of structured reasoning, text, and code contexts'
+      'Evaluated AI coding assistants and agents (Claude, Claude Code, Copilot, OpenAI Codex, Gemini) with multi-turn prompts and rubric-based scoring.',
+      'Gave RLHF-style feedback to improve how models handle reasoning, text, and code.',
+      'Ran repository-based agent evaluations: set up Docker environments and CI tests, reviewed patches, and debugged model-generated code.'
     ],
     descriptionJa: [
-      'マルチターンプロンプトエンジニアリングとルーブリックベース評価によりAIコードアシスタント（Claude Code、Copilot、Codex、Gemini Code Assist）を改善',
-      'リファクタリング、デバッグ、ドキュメンテーションタスクを実行するAIエージェント向けのコンテキストエンジニアリングプロンプトと評価フレームワークを設計',
-      '実世界のコーディングワークフローとリポジトリ改善を通じて特化型LLMエージェントを指導し、AI支援SDLCリサーチに貢献',
-      '自動テストと再現可能な環境のためにリポジトリを設定・Docker化し、GitHub統合を実装',
-      'CursorとMCP（Model Context Protocol）概念を使用してルールベースでコマンド駆動のAIワークフローをプロトタイプ化',
-      '構造化された推論、テキスト、コードコンテキストのAI理解を向上させるためRLHFパイプラインで協力'
+      'マルチターンのプロンプトとルーブリック評価で、AIコーディングアシスタントとエージェント（Claude、Claude Code、Copilot、OpenAI Codex、Gemini）を評価。',
+      '推論・テキスト・コードの扱いを改善するため、RLHF形式のフィードバックを提供。',
+      'リポジトリベースのエージェント評価を担当：Docker環境とCIテストを構築し、パッチをレビューし、モデル生成コードをデバッグ。'
     ],
-    technologies: ['Python', 'Docker', 'GitHub', 'Cursor', 'FastAPI', 'Prompt Engineering', 'RLHF', 'Devcontainers', 'MCP', 'LLM Agents'],
+    technologies: ['Claude Code', 'Copilot', 'OpenAI Codex', 'Gemini', 'Docker', 'CI', 'RLHF', 'Prompt Engineering'],
     isActive: false
   },
   {
     id: 3,
-    title: 'AI Engineer',
+    title: 'ML Engineering program',
     company: 'Anyone AI',
     companyColor: '#60a5fa',
     logo: '/images/companies/anyone_ai_logo.jpg',
-    period: 'Nov 2024 - Mar 2025',
-    location: 'United States (Remote)',
+    period: 'Nov 2024 - Apr 2025',
+    location: 'Remote',
+    locationJa: 'リモート',
+    employmentType: 'Program',
+    employmentTypeJa: 'プログラム',
     description: [
       'Hands-on program with <2% acceptance rate for high-demand ML engineering projects',
       'Built LLM-based recruitment tool using LangChain and GPT-4/Gemini with RAG system, vector embeddings, and ChromaDB for intelligent job matching and cover letter generation',
@@ -154,25 +133,26 @@ const EXPERIENCE = [
   },
   {
     id: 4,
-    title: 'Development Team Member',
-    company: 'Helte Co., Ltd',
+    title: 'Intern',
+    company: 'Helte Co., Ltd.',
     companyColor: '#4ade80',
     logo: '/images/companies/heltesail_logo.jpg',
-    period: 'Aug 2024 - Nov 2024',
+    period: 'Aug 2024 - Sep 2024',
     location: 'Tokyo, Japan (Remote)',
+    locationJa: '東京（リモート）',
     description: [
-      'Online internship program with Tokyo-based consulting firm',
-      'Contributed to UI/UX improvements resulting in 40% increase in user traffic',
-      'Focused on software documentation and agile methodologies (Scrum, Kanban)',
-      'Created and delivered presentations sharing insights for impactful changes'
+      'Remote internship with the Tokyo team, awarded through the Helte Award (Yume Project / Sail Dream Project).',
+      'Worked on specs, documentation, and testing within Scrum / Kanban.',
+      'Proposed UI/UX improvements associated with a ~40% increase in traffic and engagement.',
+      'Presented my proposals in Japanese to the company\'s CEO.'
     ],
     descriptionJa: [
-      '東京拠点のコンサルティング会社でのオンラインインターンシップ',
-      'ユーザートラフィック40%増加に繋がるUI/UX改善に貢献',
-      'ソフトウェアドキュメンテーションとアジャイル手法（Scrum、Kanban）に注力',
-      'インパクトのある変更のための洞察を共有するプレゼンテーションを作成・発表'
+      '夢プロジェクト（Sail Dream Project）のHelte賞を通じて、東京チームとのリモートインターンシップに参加。',
+      'Scrum / Kanbanの中で、仕様書作成、ドキュメント作成、テストを担当。',
+      'UI/UX改善を提案し、トラフィック／エンゲージメント約40%増加につながった。',
+      '提案内容を同社CEOに日本語でプレゼンテーション。'
     ],
-    technologies: ['JavaScript', 'UI/UX', 'Scrum', 'Kanban', 'Documentation'],
+    technologies: ['UI/UX', 'Scrum', 'Kanban', 'Documentation', 'Testing'],
     isActive: false
   }
 ];
@@ -264,9 +244,15 @@ const Timeline = () => {
                           </p>
                         </div>
                         {'employmentType' in exp && exp.employmentType && (
-                          <p className="text-zinc-500 text-xs mb-0.5">{exp.employmentType as string}</p>
+                          <p className="text-zinc-500 text-xs mb-0.5">
+                            {language === 'ja' ? exp.employmentTypeJa : exp.employmentType}
+                          </p>
                         )}
-                        <p className="text-slate-500 text-xs">{exp.location}</p>
+                        {'location' in exp && exp.location && (
+                          <p className="text-slate-500 text-xs">
+                            {language === 'ja' ? exp.locationJa : exp.location}
+                          </p>
+                        )}
                       </div>
                     </div>
 

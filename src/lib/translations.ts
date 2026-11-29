@@ -14,8 +14,8 @@ export const translations = {
     // Hero Section
     hero: {
       greeting: "Hello, I'm",
-      description: 'AI Engineer with 3+ years building ML/AI systems. Also skilled in full stack development with React, JavaScript, and modern web technologies',
-      additionalText: ". Let's create something exceptional together.",
+      description: 'AI engineer with 2 years of experience building LLM applications end to end: agents with tool calling and MCP, RAG-grounded tutors, and the APIs and backend around them',
+      additionalText: '.',
       viewWork: 'View My Work',
       getInTouch: 'Get In Touch',
       downloadResume: 'Download Resume'
@@ -23,49 +23,49 @@ export const translations = {
     // About Section
     about: {
       title: 'About Me',
-      subtitle: 'Learn more about my background, experience, and passion for Machine Learning and AI.',
+      subtitle: 'My background, the work I do now, and how I got here.',
       myBackground: 'My Background',
       quickFacts: 'Quick Facts',
       skillsAndTechnologies: 'Skills & Technologies',
       bio: {
-        intro: `Hello! I'm {name}, an AI Engineer with 3+ years building ML/AI systems. Based in Buenos Aires, Argentina, I have a passion for applying machine learning to solve complex problems and create innovative solutions.`,
-        expertise: `My expertise spans Python, SQL, machine learning frameworks like TensorFlow, Scikit-learn, and Keras, along with deployment technologies including Docker, AWS, FastAPI, and Streamlit. I've worked on diverse projects from credit risk analysis to multimodal ML systems.`,
-        fullstack: `I'm also skilled in full stack development with React, JavaScript, Next.js, and modern web technologies, enabling me to build complete AI-powered applications from backend models to user interfaces.`,
-        current: `Currently, I'm working as an AI Engineer at Taller Technologies, contributing to an agentic operating system platform that orchestrates multiple AI engineering agents for code analysis, document processing, and project setup. Previously at Algolabs AI, I built a smart pallet recognition system using YOLO-based object detection that enables warehouse robots to identify and match product positions in real-time. I hold a degree in Software Engineering from UADE University (Argentine University of Enterprise) and am multilingual (Spanish, English C1, Japanese JLPT N1).`
+        intro: `Hello! I'm {name}, an AI engineer based in Buenos Aires, Argentina, with 2 years of experience. I build LLM applications end to end: agents with tool calling and MCP, RAG-grounded tutors, and the APIs and backend around them.`,
+        expertise: `At Taller Technologies I work as a Forward Deployed Engineer / AI Engineer on Taller Academy, the company's AI-native enterprise learning platform. I'm a core developer on the launch team: it has reached 7,000+ enrollments and is now used by client teams. I built its production LLM agent and a cited RAG tutor, and I work in English with clients.`,
+        fullstack: `I also evaluate AI coding tools part-time for LinkedIn, also in English. Before that, I shipped production computer vision at Algolabs AI and evaluated coding models and agents at Scale AI / Outlier.`,
+        current: `I graduated from UADE (Universidad Argentina de la Empresa) with a Software Development degree in Aug 2026. Japanese JLPT N1, English C1, Spanish native.`
       },
       facts: {
-        experience: '3+ years ML experience',
+        experience: '2 years of AI engineering experience',
         location: 'Based in Buenos Aires, Argentina',
-        education: 'Degree in Software Engineering',
-        languages: 'Multilingual (Spanish, English C1, Japanese N1)',
-        role: 'ML Engineer / Software Engineer',
-        fullStack: 'Full Stack Developer'
+        education: 'UADE, Software Development degree (graduated Aug 2026)',
+        languages: 'Japanese JLPT N1 · English C1 (EF SET), Cambridge FCE B2 · Spanish native',
+        role: 'Forward Deployed Engineer / AI Engineer',
+        fullStack: 'LLM applications, agents & RAG · Full-stack (Next.js, TypeScript, Python)'
       }
     },
     // Timeline Section
     timeline: {
       title: 'Professional Experience',
-      subtitle: 'My journey in Machine Learning and AI, from hands-on development to cutting-edge research.',
+      subtitle: 'Production LLM applications, computer vision, and AI evaluation work, plus the program and internship that came before.',
       present: 'Present'
     },
     // Projects Section
     projects: {
       title: 'Featured Projects',
-      subtitle: 'Here are some of my recent projects that showcase my Machine Learning and full stack development skills. Click on any project to see detailed information.',
+      subtitle: 'Anyone AI program projects and personal projects. Click any project for details.',
       viewDetails: 'View Details',
       viewCode: 'View Code',
       liveDemo: 'Live Demo',
       viewDemo: 'View Demo',
       interactiveDashboard: 'Interactive Dashboard',
-      moreProjects: 'Currently Building: Agentic OS Platform',
-      moreProjectsDesc: "Contributing to an AI engineering platform at Taller Technologies that orchestrates multiple agents for code analysis, document processing, and project setup. New ML work in progress — get in touch to collaborate.",
+      moreProjects: 'Open to Applied AI Engineering Roles',
+      moreProjectsDesc: 'Available to start April 2027. In Tokyo from 14 Dec 2026 to 20 Feb 2027 for in-person interviews.',
       collaborate: "Let's Collaborate",
       // Project Modal Content
       modal: {
-        projectImpact: 'Project Impact',
-        businessProblem: 'Business Problem Solved',
-        technicalAchievement: 'Technical Achievement',
-        keyResults: 'Key Results',
+        projectImpact: 'Overview',
+        businessProblem: 'Context',
+        technicalAchievement: 'What I Built',
+        keyResults: 'Key Points',
         technicalArchitecture: 'Technical Architecture',
         beforeManual: 'Before: Manual Process',
         afterAutomated: 'After: Automated Pipeline',
@@ -113,8 +113,8 @@ export const translations = {
     // Hero Section
     hero: {
       greeting: 'はじめまして、',
-      description: 'ML/AIシステムを3年以上構築してきたAIエンジニア。React、JavaScript、最新のWeb技術を使ったフルスタック開発も得意としています',
-      additionalText: '。一緒に素晴らしいものを創造しましょう。',
+      description: 'AIエンジニアとして2年の経験。ツール呼び出しとMCPを使うエージェント、RAGに基づくAIチューター、それを支えるAPI・バックエンドまで、LLMアプリケーションをエンドツーエンドで開発しています',
+      additionalText: '。',
       viewWork: '作品を見る',
       getInTouch: 'お問い合わせ',
       downloadResume: '履歴書ダウンロード'
@@ -122,49 +122,49 @@ export const translations = {
     // About Section
     about: {
       title: '私について',
-      subtitle: '私の経歴、経験、機械学習とAIへの情熱について詳しくご紹介します。',
+      subtitle: '経歴と現在の仕事、ここまでの歩みをご紹介します。',
       myBackground: '私の経歴',
       quickFacts: '基本情報',
       skillsAndTechnologies: 'スキルと技術',
       bio: {
-        intro: `こんにちは！私は{name}、ML/AIシステムを3年以上構築してきたAIエンジニアです。アルゼンチンのブエノスアイレス在住で、機械学習を使って複雑な問題を解決し、革新的なソリューションを作ることに情熱を注いでいます。`,
-        expertise: `私の専門知識は、Python、SQL、TensorFlow、Scikit-learn、Kerasなどの機械学習フレームワーク、そしてDocker、AWS、FastAPI、Streamlitなどのデプロイメント技術に及びます。信用リスク分析からマルチモーダルMLシステムまで、多様なプロジェクトに取り組んできました。`,
-        fullstack: `また、React、JavaScript、Next.js、現代的なWeb技術を使ったフルスタック開発にも習熟しており、バックエンドモデルからユーザーインターフェースまで、完全なAI駆動アプリケーションを構築できます。`,
-        current: `現在はTaller TechnologiesでAIエンジニアとして、コード分析、ドキュメント処理、プロジェクトセットアップのために複数のAIエンジニアリングエージェントを調整するエージェント型OSプラットフォームの開発に貢献しています。以前はAlgolabs AIで、YOLOベースのオブジェクト検出を使用して、倉庫ロボットがリアルタイムで製品位置を識別・照合できるスマートパレット認識システムを構築しました。UADE大学（アルゼンチン企業大学）でソフトウェア工学の学位を取得し、多言語話者（スペイン語、英語C1、日本語JLPT N1）です。`
+        intro: `こんにちは！アルゼンチン・ブエノスアイレス在住のAIエンジニア、{name}です。経験は2年。ツール呼び出しとMCPを使うエージェント、RAGに基づくAIチューター、それを支えるAPI・バックエンドまで、LLMアプリケーションをエンドツーエンドで開発しています。`,
+        expertise: `Taller Technologiesでは、フォワードデプロイドエンジニア / AIエンジニアとして、同社のAIネイティブな企業向け学習プラットフォーム「Taller Academy」を開発しています。立ち上げチームのコア開発者として参加し、受講登録は7,000件以上、現在はクライアント企業のチームにも利用されています。本番環境のLLMエージェントと出典付きRAGチューターを構築し、クライアントとは英語でやり取りしています。`,
+        fullstack: `また、LinkedInでパートタイムとしてAIコーディングツールの評価も英語で行っています。それ以前は、Algolabs AIで本番環境のコンピュータビジョンを開発し、Scale AI / Outlierでコーディングモデルとエージェントの評価を担当しました。`,
+        current: `2026年8月、UADE（Universidad Argentina de la Empresa）でソフトウェア開発の学位を取得して卒業。日本語 JLPT N1、英語 C1、スペイン語 母語。`
       },
       facts: {
-        experience: '3年以上のML経験',
+        experience: 'AIエンジニアとして2年の経験',
         location: 'アルゼンチン、ブエノスアイレス在住',
-        education: 'ソフトウェア工学学位取得',
-        languages: '多言語話者（スペイン語、英語C1、日本語N1）',
-        role: 'MLエンジニア / ソフトウェアエンジニア',
-        fullStack: 'フルスタック開発者'
+        education: 'UADE ソフトウェア開発学位（2026年8月卒業）',
+        languages: '日本語 JLPT N1・英語 C1（EF SET）、Cambridge FCE B2・スペイン語 母語',
+        role: 'フォワードデプロイドエンジニア / AIエンジニア',
+        fullStack: 'LLMアプリ・エージェント・RAG・フルスタック（Next.js、TypeScript、Python）'
       }
     },
     // Timeline Section
     timeline: {
       title: '職歴',
-      subtitle: '最先端の研究から実践的な開発まで、機械学習とAIにおける私の歩み。',
+      subtitle: '本番環境のLLMアプリケーション、コンピュータビジョン、AI評価の実務と、それ以前のプログラム・インターンシップ。',
       present: '現在'
     },
     // Projects Section  
     projects: {
       title: '注目プロジェクト',
-      subtitle: '機械学習とフルスタック開発のスキルを紹介する最近のプロジェクトです。詳細情報を見るには任意のプロジェクトをクリックしてください。',
+      subtitle: 'Anyone AIプログラムのプロジェクトと個人プロジェクトです。クリックすると詳細を表示します。',
       viewDetails: '詳細を見る',
       viewCode: 'コードを見る',
       liveDemo: 'ライブデモ',
       viewDemo: 'デモを見る',
       interactiveDashboard: 'インタラクティブダッシュボード',
-      moreProjects: '現在開発中：エージェント型OSプラットフォーム',
-      moreProjectsDesc: 'Taller Technologiesで、コード分析、ドキュメント処理、プロジェクトセットアップのために複数のエージェントを調整するAIエンジニアリングプラットフォームに貢献中。新しいMLプロジェクトも進行中—コラボレーションのご相談はお気軽に。',
+      moreProjects: 'AIエンジニア職を探しています',
+      moreProjectsDesc: '2027年4月から勤務可能です。2026年12月14日〜2027年2月20日は対面面接のため東京に滞在します。',
       collaborate: '一緒に働きましょう',
       // Project Modal Content
       modal: {
-        projectImpact: 'プロジェクトの影響',
-        businessProblem: '解決したビジネス問題',
-        technicalAchievement: '技術的成果',
-        keyResults: '主要な結果',
+        projectImpact: '概要',
+        businessProblem: '背景',
+        technicalAchievement: '担当・構築内容',
+        keyResults: 'ポイント',
         technicalArchitecture: '技術アーキテクチャ',
         beforeManual: '以前：手動プロセス',
         afterAutomated: '現在：自動化パイプライン',

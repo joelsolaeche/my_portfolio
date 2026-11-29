@@ -47,6 +47,10 @@ const ProjectCard = memo(function ProjectCard({
   t 
 }: ProjectCardProps) {
   const demo: string = project.demo;
+  const github: string = project.github;
+  const label = 'label' in project
+    ? (language === 'ja' ? project.labelJa : project.label)
+    : null;
   return (
     <motion.div
       initial={hasAnimated ? false : { opacity: 0, y: 30 }}
@@ -87,6 +91,11 @@ const ProjectCard = memo(function ProjectCard({
 
       {/* Project Content */}
       <div className="p-5">
+        {label && (
+          <span className="inline-block mb-2 px-2 py-0.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[11px] font-medium tracking-wide">
+            {label}
+          </span>
+        )}
         <h3 className="text-base font-semibold text-slate-100 mb-2 group-hover:text-blue-400 transition-colors duration-200">
           {language === 'ja' && project.titleJa ? project.titleJa : project.title}
         </h3>
@@ -111,8 +120,9 @@ const ProjectCard = memo(function ProjectCard({
         
         {/* Project Links */}
         <div className="flex gap-4">
+          {github && (
           <motion.a
-            href={project.github}
+            href={github}
             target="_blank"
             rel="noopener noreferrer"
             onClick={(e) => e.stopPropagation()}
@@ -125,7 +135,8 @@ const ProjectCard = memo(function ProjectCard({
             </svg>
             {t.projects.viewCode}
           </motion.a>
-          
+          )}
+
           {demo !== '#' && (
             <motion.a
               href={demo}

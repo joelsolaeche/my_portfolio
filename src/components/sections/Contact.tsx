@@ -230,7 +230,7 @@ const Contact = () => {
               </h3>
               <div className={`grid grid-cols-1 ${language === 'ja' ? 'sm:grid-cols-3' : 'sm:grid-cols-2'} gap-2`}>
                 <a
-                  href="/resumes/Joel_Solaeche_Resume_EN_202605.pdf"
+                  href="/resumes/Joel_Solaeche_Resume_EN_202611.pdf"
                   download="Joel_Solaeche_Resume_EN.pdf"
                   className="flex items-center justify-center gap-2 px-3 py-2 bg-blue-600/15 text-blue-400 rounded-lg text-sm font-medium hover:bg-blue-600/25 transition-colors duration-200 border border-blue-500/20 cursor-pointer"
                 >

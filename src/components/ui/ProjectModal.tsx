@@ -118,6 +118,11 @@ const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose, project })
             </div>
             
             <div className="absolute bottom-3 sm:bottom-6 left-4 sm:left-6 right-12 sm:right-16">
+              {'label' in project && (
+                <span className="inline-block mb-1.5 px-2 py-0.5 rounded-full bg-black/30 border border-white/20 text-white text-[11px] font-medium">
+                  {language === 'ja' ? project.labelJa : project.label}
+                </span>
+              )}
               <h2 className="text-xl sm:text-3xl font-bold text-white mb-1 sm:mb-2 line-clamp-2">
                 {language === 'ja' && project.titleJa ? project.titleJa : project.title}
               </h2>
@@ -248,6 +253,7 @@ const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose, project })
               
               {/* Links */}
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-4 sm:pt-6 border-t border-slate-700">
+                {project.github && (
                 <a
                   href={project.github}
                   target="_blank"
@@ -259,7 +265,8 @@ const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose, project })
                   </svg>
                   {t.projects.viewCode}
                 </a>
-                
+                )}
+
                 {project.demo !== '#' && (
                   <a
                     href={project.demo}
